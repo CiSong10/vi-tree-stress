@@ -35,7 +35,7 @@ def main():
 
     visualize_ndvi_vs_stress(tree_polygons, working_dir)
 
-    # fit_logistic_regression(tree_polygons, vi_cols, working_dir)
+    fit_logistic_regression(tree_polygons, vi_cols, working_dir)
 
 
 def visualize_ndvi_vs_stress(tree_polygons, working_dir, ndvi_col="NDVI"):
